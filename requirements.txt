@@ -1,6 +1,6 @@
-opencv-python
+streamlit
+opencv-python-headless
 torch
 transformers
 numpy
 pillow
-pygame
